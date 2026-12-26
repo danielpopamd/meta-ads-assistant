@@ -1,0 +1,37 @@
+{
+  "name": "meta-ads-assistant",
+  "version": "1.0.0",
+  "description": "Find worn-out Meta Ads on Facebook and Instagram, see why others are blocked and pick the next test. For ecommerce teams and paid social agencies. You approve changes, and new campaigns start paused.",
+  "author": {
+    "name": "AdPlug",
+    "url": "https://adplug.app"
+  },
+  "homepage": "https://adplug.app/integrations/meta-ads",
+  "license": "MIT",
+  "keywords": [
+    "adplug",
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "advertising"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Meta Ads by AdPlug",
+    "shortDescription": "Find worn-out Meta Ads on Facebook and Instagram, see why others are blocked and pick the next test. For ecommerce teams and paid social agencies. You approve changes, and new campaigns start paused.",
+    "longDescription": "Audit Meta Ads by campaign, ad set and ad, and see which placements, ages and devices take the budget. You can also get a weekly or monthly report, look up competitors in Meta's Ad Library and build the next campaign, which stays paused while you review it. You decide what goes live.",
+    "developerName": "AdPlug",
+    "category": "Marketing",
+    "websiteURL": "https://adplug.app/integrations/meta-ads",
+    "privacyPolicyURL": "https://adplug.app/privacy",
+    "termsOfServiceURL": "https://adplug.app/terms",
+    "defaultPrompt": [
+      "Audit my Meta Ads over the last 30 days, down to ad level and tracking. Give me the top 5 fixes, ranked by impact.",
+      "Which of my Meta ads are wearing out, and what would you test instead?",
+      "Which ads should be running but aren't, what's blocking each one, and what would you do about it?"
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "meta-ads-assistant": {
+      "type": "http",
+      "url": "https://api.adplug.app/mcp/meta-ads",
+      "auth": "oauth"
+    }
+  }
+}

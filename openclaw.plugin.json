@@ -1,0 +1,18 @@
+{
+  "id": "meta-ads-assistant",
+  "name": "Meta Ads by AdPlug",
+  "description": "Find worn-out Meta Ads on Facebook and Instagram, see why others are blocked and pick the next test. For ecommerce teams and paid social agencies. You approve changes, and new campaigns start paused.",
+  "version": "1.0.0",
+  "categories": [
+    "sales-marketing"
+  ],
+  "recommendedPrompts": [
+    "Audit my Meta Ads over the last 30 days, down to ad level and tracking. Give me the top 5 fixes, ranked by impact.",
+    "Which of my Meta ads are wearing out, and what would you test instead?",
+    "Which ads should be running but aren't, what's blocking each one, and what would you do about it?"
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

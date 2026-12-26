@@ -1,0 +1,15 @@
+{
+  "name": "meta-ads-assistant",
+  "version": "1.0.0",
+  "description": "Find worn-out Meta Ads on Facebook and Instagram, see why others are blocked and pick the next test. For ecommerce teams and paid social agencies. You approve changes, and new campaigns start paused.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://adplug.app/integrations/meta-ads",
+  "keywords": [
+    "adplug",
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "advertising"
+  ]
+}
